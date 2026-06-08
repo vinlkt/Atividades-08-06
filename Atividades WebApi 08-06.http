@@ -1,0 +1,6 @@
+@Atividades_WebApi_08_06_HostAddress = http://localhost:5279
+
+GET {{Atividades_WebApi_08_06_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
